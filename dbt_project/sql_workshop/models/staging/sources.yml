@@ -1,0 +1,18 @@
+version: 2
+
+sources:
+  - name: public
+    schema: public
+    tables:
+      - name: closest_dealerships         
+      - name: countries                   
+      - name: customer_sales              
+      - name: customer_survey             
+      - name: customers                   
+      - name: dealerships                 
+      - name: emails                      
+      - name: products                    
+      - name: public_transportation_by_zip
+      - name: sales                       
+      - name: salespeople                  
+      - name: top_cities_data              

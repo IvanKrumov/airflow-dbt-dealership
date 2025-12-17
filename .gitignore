@@ -1,0 +1,49 @@
+# Airflow
+logs/
+airflow-*.pid
+airflow.cfg
+airflow.db
+airflow_login*
+standalone_admin_password.txt
+webserver_config.py
+
+# dbt
+dbt_project/*/target/
+dbt_project/*/dbt_packages/
+dbt_project/*/logs/
+dbt_project/*/.user.yml
+*.msgpack
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+
+# Docker
+docker-compose.override.yml
+
+# Credentials (NEVER COMMIT THESE!)
+.env
+*.pem
+*.key
+*credentials*
+*secrets*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.OLD.yml
